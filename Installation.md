@@ -34,13 +34,14 @@ Verify your Maven version by typing the folowing command:
 ```
 mvn --version
 ```
-## Linux
+##Linux
 
 If you want to download Maven and JavaJDK with your package manager be sure to fullfill the system requirements otherwise follow the next steps.
 
+### Installing Java
 Download JavaJDK based on your [distro](https://www.oracle.com/java/technologies/javase-jdk14-downloads.html) or OpenJDK 14 [here](https://download.java.net/java/GA/jdk14.0.1/664493ef4a6946b186ff29eb326336a2/7/GPL/openjdk-14.0.1_linux-x64_bin.tar.gz).
 
-### Linux Platforms
+**Linux Platforms**
 
 Navigate to your preferred install location and extract the .tar.gz archive file using:
 
@@ -67,7 +68,7 @@ Verify your Java version by typing the folowing command:
 java -version
 ```
 
-### Debian-Based Linux Platforms
+**Debian-Based Linux Platforms**
 
 Type:
 
@@ -79,7 +80,7 @@ Verify your Java version by typing the folowing command:
 java -version
 ```
 
-### RPM-Based Linux Platforms
+**RPM-Based Linux Platforms**
 
 Type the following command to install the package:
 
@@ -98,4 +99,6 @@ You can now delete the ```.rpm``` file and very your installation by typing:
 ```
 java -version
 ```
+
+### Installing Maven
 ## MacOS
