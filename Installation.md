@@ -10,5 +10,6 @@ The terminal should run in fullscreen mode or maximized window mode.
 If these requirements are not met we cannot ensure a high quality CLI experience.
 
 ## Windows
+Download [conEmu](https://conemu.github.io/) terminal.
 ## Linux
 ## MacOS
