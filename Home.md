@@ -1,6 +1,6 @@
 <!--ts-->
-   * [gh-md-toc](#gh-md-toc)
-   * [Table of contents](#table-of-contents)
+   * [Installation](https://github.com/S0NN1/ing-sw-2020-piemonti-pirovano-sonnino/wiki/Installation)
+   * [Compiling](#table-of-contents)
    * [Installation](#installation)
    * [Usage](#usage)
       * [STDIN](#stdin)
