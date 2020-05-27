@@ -45,6 +45,7 @@ Navigate to your preferred install location and extract the .tar.gz archive file
 Now let's set the ```PATH``` variable by typing the following code:
 
 ``` cd $HOME ```
+
 ```nano .bashrc```
 
 Add the following line to the end of ```.bashrc```:
