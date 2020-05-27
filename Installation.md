@@ -1,8 +1,8 @@
 # Installation
 ## System Requirements
-- Linux, MacOS or Windows OS with an active terminal
-- Java SE JDK 14 (OracleJDK or OpenJDK) with enviroment variables set
-- Maven framework version 3.0 (or newer)
+- Linux, MacOS or Windows OS with an active terminal.
+- Java SE JDK 14 ([OracleJDK](https://jdk.java.net/14/) or [OpenJDK](https://openjdk.java.net/projects/jdk/14/)).
+- Maven framework version 3.0 (or newer).
 
 **WARNING:** For the best CLI experience, we suggest using a native linux terminal with a font size
 set to 12 (or below), a line spacing set to 0.9 (or below) and a screen resolution of 1920x1080.
