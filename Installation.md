@@ -44,8 +44,8 @@ Navigate to your preferred install location and extract the .tar.gz archive file
 
 Now let's set the ```PATH``` variable by typing the following code:
 
-``` cd $HOME 
-nano .bashrc```
+``` cd $HOME ```
+```nano .bashrc```
 
 Add the following line to the end of ```.bashrc```:
 
@@ -62,6 +62,7 @@ Type:
 
 Verify your Java version by typing the folowing command:
 ```java -version```
+
 ### RPM-Based Linux Platforms
 
 Type the following command to install the package:
