@@ -96,7 +96,7 @@ Upgrade the package using the following command:
 rpm -Uvh jdk-14.<version-number>-x64_bin.rpm 
 ```
 
-You can now delete the ```.rpm``` file and very your installation by typing: 
+You can now delete the ```.rpm``` file and verify your installation by typing: 
 
 ```
 java -version
@@ -118,3 +118,17 @@ nano .bashrc
 export PATH=/<path-to-extracted-folder/bin:$PATH
 ```
 ## MacOS
+
+### Installing Java
+
+Download [JavaJDK 14](https://www.oracle.com/java/technologies/javase/jdk14-archive-downloads.html), double-click on ```.dmg``` file and **Install** it.
+
+Verify your Java version by typing the folowing command:
+
+```
+java -version
+```
+
+### Installing Maven
+
+Follow Linux installation steps.
