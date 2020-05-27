@@ -103,4 +103,18 @@ java -version
 ```
 
 ### Installing Maven
+
+Download [Maven](https://mirror.nohup.it/apache/maven/maven-3/3.6.3/binaries/apache-maven-3.6.3-bin.tar.gz), extract it with:
+
+```
+tar zxvf maven.<version-number>-x64_bin.tar.gz
+```
+
+Set ```PATH``` variable by appending this command to ```.bashrc``` as previous steps:
+
+```
+cd $HOME 
+nano .bashrc
+export PATH=/<path-to-extracted-folder/bin:$PATH
+```
 ## MacOS
