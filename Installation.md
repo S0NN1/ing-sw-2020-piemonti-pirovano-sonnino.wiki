@@ -16,8 +16,8 @@ If you use [Windows Subsytem for Linux (WSL)](https://docs.microsoft.com/en-us/w
 
 Download [Oracle Java 14](https://www.oracle.com/java/technologies/javase/jdk14-archive-downloads.html) or [OpenJDK 14](https://download.java.net/java/GA/jdk14.0.1/664493ef4a6946b186ff29eb326336a2/7/GPL/openjdk-14.0.1_windows-x64_bin.zip).
 
-Extract content from the zip folder to your preferred location, then go to ```Start>Edit``` the system environment variables>Environment Variables ...
+Extract content from the zip folder to your preferred location, then go to ```Start>Edit the system environment variables>Environment Variables ...``` 
 
-In the User Section select
+In the User Section select ```Path``` variable and click on ```Edit```.
 ## Linux
 ## MacOS
