@@ -1,4 +1,4 @@
-Welcome to the ing-sw-2020-piemonti-pirovano-sonnino wiki, hope you will like our game :) !
+Welcome to the ing-sw-2020-piemonti-pirovano-sonnino wiki, hope you will like our game 😊 !
 <!--ts-->
    * [Installation](https://github.com/S0NN1/ing-sw-2020-piemonti-pirovano-sonnino/wiki/Installation)
        * [System Requirements](https://github.com/S0NN1/ing-sw-2020-piemonti-pirovano-sonnino/wiki/Installation#system-requirements)
