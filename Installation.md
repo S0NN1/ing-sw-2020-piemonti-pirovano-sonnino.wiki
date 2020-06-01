@@ -36,7 +36,7 @@ Verify your Maven version by typing the folowing command:
 ```
 mvn --version
 ```
-##Linux
+## Linux
 
 If you want to download Maven and JavaJDK with your package manager be sure to fullfill the system requirements otherwise follow the next steps.
 
