@@ -6,7 +6,7 @@ After installing and dowloading required software, clone this repo by either dow
 
 Open a terminal, navigate to the folder and compile sources of the package by typing:
 ```
-cd /path/to/folder
+cd /path/to/project/home/directory
 mvn clean package
 ``` 
 
