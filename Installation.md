@@ -1,4 +1,11 @@
 # Installation
+## Using the self-contained installer (recommended)
+Download the correct installer based on your OS from releases page.
+Once downloaded, open it and install the application following the steps provided.
+(**WINDOWS ONLY**) In order to enable ANSI colors on command line interface (cmd) you must run the provided batch file with administrator rights before playing.
+**WARNING:** For the best CLI experience, it's required a minimum resolution of 1920x1080, based on the font size you might want to zoom out/in your terminal, or run it in fullscreen mode.
+If these requirements are not met we cannot ensure a high quality CLI experience.
+## Using JAR files
 ## System Requirements
 - Linux, MacOS or Windows OS with an active terminal.
 - Java SE JDK 14 ([OracleJDK](https://jdk.java.net/14/) or [OpenJDK](https://openjdk.java.net/projects/jdk/14/)).
