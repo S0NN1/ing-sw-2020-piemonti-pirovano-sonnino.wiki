@@ -1,7 +1,7 @@
 <!--ts-->
    * [Installation](https://github.com/S0NN1/ing-sw-2020-piemonti-pirovano-sonnino/wiki/Installation)
-       * [Using the self-contained installer](https://github.com/S0NN1/ing-sw-2020-piemonti-pirovano-sonnino/wiki/Installation#system-requirements)
-       * [Using JAR files](https://github.com/S0NN1/ing-sw-2020-piemonti-pirovano-sonnino/wiki/Installation#system-requirements)
+       * [Using the self-contained installer](https://github.com/S0NN1/ing-sw-2020-piemonti-pirovano-sonnino/wiki/Installation#using-the-self-contained-installer-recommended)
+       * [Using JAR files](https://github.com/S0NN1/ing-sw-2020-piemonti-pirovano-sonnino/wiki/Installation#using-jar-files)
            * [System Requirements](https://github.com/S0NN1/ing-sw-2020-piemonti-pirovano-sonnino/wiki/Installation#system-requirements)
            * [Windows](https://github.com/S0NN1/ing-sw-2020-piemonti-pirovano-sonnino/wiki/Installation#Windows)
            * [Linux](https://github.com/S0NN1/ing-sw-2020-piemonti-pirovano-sonnino/wiki/Installation#Linux)
