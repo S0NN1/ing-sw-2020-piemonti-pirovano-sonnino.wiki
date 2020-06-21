@@ -6,7 +6,7 @@ Once downloaded, open it and install the application following the steps provide
 
 (**MACOS ONLY**) Due to a bug with jpackage aftere installation, you need to run the .sh instead of the default shortcut in Applications foler.
 
-**WARNING:** For the best CLI experience, it's required a minimum resolution of 1920x1080, based on the font size and line spacing you might want to zoom out/in your terminal, or run it in fullscreen mode.
+**WARNING:** For the best CLI experience, it's required a minimum resolution of 1920x1080 and a monospace font; based on the font size and line spacing you might want to zoom out/in your terminal, or run it in fullscreen mode.
 If these requirements are not met we cannot ensure a high quality CLI experience.
 # Using JAR files
 ## System Requirements
@@ -14,7 +14,7 @@ If these requirements are not met we cannot ensure a high quality CLI experience
 - Java SE JDK 14 ([OracleJDK](https://jdk.java.net/14/) or [OpenJDK](https://openjdk.java.net/projects/jdk/14/)).
 - [Maven](https://maven.apache.org/) framework version 3.0 (or newer).
 
-**WARNING:** For the best CLI experience, we suggest using a native linux terminal with a font size
+**WARNING:** For the best CLI experience, we suggest using a native linux terminal with a monospace font with size
 set to 12 (or below), a line spacing set to 0.9 (or below) and a screen resolution of 1920x1080.
 The terminal should run in fullscreen mode or maximized window mode.
 If these requirements are not met we cannot ensure a high quality CLI experience.
