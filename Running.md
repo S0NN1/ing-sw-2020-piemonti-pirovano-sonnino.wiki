@@ -10,6 +10,8 @@ You'll have to choose if you want to launch server, CLI client or GUI client by 
 
 In order to play, you'll have to launch at least one server and two clients (either CLI or GUI).
 
+In order to play multiplayer from different locations port forwarding it's needed.
+
 ## Using the installer
 
 Open the installer and choose a directory in order to copy the game files. A new desktop shortcut will be created, simply double click on it and the game will be launched. In this case you don't need Java 14 installed, because it's pre-packaged into the installation files.
