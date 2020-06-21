@@ -24,6 +24,8 @@ Download [conEmu](https://conemu.github.io/) terminal.
 
 If you use [Windows Subsytem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install-win10) or [MinGW](http://www.mingw.org/) you can skip to Linux installation steps.
 
+Alternatively if you use Windows Command Line follow the steps below and run the provided ```.bat```.
+
 ### Installing Java
 
 Download [Oracle Java 14](https://www.oracle.com/java/technologies/javase/jdk14-archive-downloads.html) or [OpenJDK 14](https://download.java.net/java/GA/jdk14.0.1/664493ef4a6946b186ff29eb326336a2/7/GPL/openjdk-14.0.1_windows-x64_bin.zip).
