@@ -4,7 +4,7 @@ Once downloaded, open it and install the application following the steps provide
 
 (**WINDOWS ONLY**) In order to enable ANSI colors on command line interface (cmd) you must run the provided batch file with administrator rights before playing.
 
-(**MACOS ONLY**) Due to a bug with jpackage aftere installation, you need to run the .sh instead of the default shortcut in Applications foler.
+(**MACOS ONLY**) Due to a bug with jpackage after installation, you need to run the .sh instead of the default shortcut in Applications folder.
 
 **WARNING:** For the best CLI experience, it's required a minimum resolution of 1920x1080 and a monospace font; based on the font size, DPI scaling and line spacing you might want to zoom out/in your terminal, or run it in fullscreen mode.
 If these requirements are not met we cannot ensure a high quality CLI experience.
