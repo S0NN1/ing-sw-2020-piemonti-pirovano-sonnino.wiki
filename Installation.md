@@ -44,7 +44,7 @@ Download [Maven](https://mirror.nohup.it/apache/maven/maven-3/3.6.3/binaries/apa
 
 Extract to preferred location and repreat above steps.
 
-Verify your Maven version by typing the folowing command:
+Verify your Maven version by typing the following command:
 ```
 mvn --version
 ```
