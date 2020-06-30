@@ -10,7 +10,7 @@ You'll have to choose if you want to launch server, CLI client or GUI client by 
 
 In order to play, you'll have to launch at least one server and two clients (either CLI or GUI).
 
-In order to play multiplayer from different locations port forwarding it's needed.
+In order to play multiplayer from different locations port forwarding is needed.
 
 ## Using the installer
 
