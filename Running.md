@@ -1,6 +1,6 @@
 ## Using the JAR file
 
-Once you met all the requirements, open a terminal and go to the project target directory (which has to be previously built with maven). Once there, execute these commands:
+Once you met all the requirements, open a terminal and go to the project target directory (which has to be previously built with maven). Once there, execute this command:
 
 ``` 
 java -jar GC01-<version>-jar-with-dependencies.jar
