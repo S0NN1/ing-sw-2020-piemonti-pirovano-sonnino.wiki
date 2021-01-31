@@ -22,7 +22,7 @@ If these requirements are not met we cannot ensure a high quality CLI experience
 ## Windows
 Download [conEmu](https://conemu.github.io/) terminal.
 
-If you use [Windows Subsytem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install-win10) or [MinGW](http://www.mingw.org/) you can skip to Linux installation steps.
+If you use [Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install-win10) or [MinGW](http://www.mingw.org/) you can skip to Linux installation steps.
 
 Alternatively if you use Windows Command Line follow the steps below and run the provided ```.bat```.
 
