@@ -34,7 +34,7 @@ Extract content from the zip folder to your preferred location, then go to ```St
 
 In the User Section select ```Path``` variable and click on ```Edit```; select ```New``` and type ```C:\Users\<your-user>\<path-to-extracted-folder>\bin```, then save and exit.
 
-Open ```Start>cmd.exe``` and verify your Java version by typing the folowing command:
+Open ```Start>cmd.exe``` and verify your Java version by typing the following command:
 ```
 java -version
 ```
@@ -50,7 +50,7 @@ mvn --version
 ```
 ## Linux
 
-If you want to download Maven and JavaJDK with your package manager be sure to fullfill the system requirements otherwise follow the next steps.
+If you want to download Maven and JavaJDK with your package manager be sure to fulfill the system requirements otherwise follow the next steps.
 
 ### Installing Java
 Download JavaJDK based on your [distro](https://www.oracle.com/java/technologies/javase-jdk14-downloads.html) or OpenJDK 14 [here](https://download.java.net/java/GA/jdk14.0.1/664493ef4a6946b186ff29eb326336a2/7/GPL/openjdk-14.0.1_linux-x64_bin.tar.gz).
@@ -76,7 +76,7 @@ Add the following line to the end of ```.bashrc```:
 export PATH=/<path-to-extracted-folder/bin:$PATH
 ```
 
-Verify your Java version by typing the folowing command:
+Verify your Java version by typing the following command:
 
 ```
 java -version
@@ -88,7 +88,7 @@ Type:
 
 ```sudo apt install /path/to/package/name.deb```
 
-Verify your Java version by typing the folowing command:
+Verify your Java version by typing the following command:
 
 ```
 java -version
@@ -135,7 +135,7 @@ export PATH=/<path-to-extracted-folder/bin:$PATH
 
 Download [JavaJDK 14](https://www.oracle.com/java/technologies/javase/jdk14-archive-downloads.html), double-click on ```.dmg``` file and **Install** it.
 
-Verify your Java version by typing the folowing command:
+Verify your Java version by typing the following command:
 
 ```
 java -version
