@@ -42,7 +42,7 @@ java -version
 
 Download [Maven](https://mirror.nohup.it/apache/maven/maven-3/3.6.3/binaries/apache-maven-3.6.3-bin.zip).
 
-Extract to preferred location and repreat above steps.
+Extract to preferred location and repeat above steps.
 
 Verify your Maven version by typing the following command:
 ```
